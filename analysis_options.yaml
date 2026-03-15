@@ -1,0 +1,15 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - "build/**"
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - "lib/generated_plugin_registrant.dart"
+  errors:
+    # اختياري: لو في تحذيرات معينة بتجننه ممكن تخليها ignore هنا
+    todo: ignore
+
+linter:
+  rules:
+    # avoid_print: false
